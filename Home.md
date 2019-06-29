@@ -23,14 +23,14 @@ Just put `全小写.txt` in the `file\` folder, or the new word base that you wa
 
 use `g++` to compile and run the program `bin\includes\HowToUseDatabase_h.cpp`, and it will generate 100 fake words.
 
-### 深度自定义（折腾）
+### User-Customize（Fuck Up）
 
-比较麻烦，日后写文档。
+Im just 2 lazy 2 du it lol
 
 ## Contributors
 
-什么都不会的菜鸡[![@Edsger-Wybe-Dijkstra](https://avatars1.githubusercontent.com/u/40728083?s=60&v=4)](https://github.com/Edsger-Wybe-Dijkstra)@Edsger-Wybe-Dijkstra
+I know nothing[![@Edsger-Wybe-Dijkstra](https://avatars1.githubusercontent.com/u/40728083?s=60&v=4)](https://github.com/Edsger-Wybe-Dijkstra)@Edsger-Wybe-Dijkstra
 
-光头 [![@ethan-enhe](https://avatars0.githubusercontent.com/u/32587510?s=60&v=4)](https://github.com/ethan-enhe)@ethan-enhe
+Bald man [![@ethan-enhe](https://avatars0.githubusercontent.com/u/32587510?s=60&v=4)](https://github.com/ethan-enhe)@ethan-enhe
 
-可耐的 [![@FilaretKun](https://avatars3.githubusercontent.com/u/43267021?s=60&v=4)](https://github.com/FilaretKun)@FilaretKun
+Cute [![@FilaretKun](https://avatars3.githubusercontent.com/u/43267021?s=60&v=4)](https://github.com/FilaretKun)@FilaretKun
