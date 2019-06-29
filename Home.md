@@ -29,7 +29,7 @@ Im just 2 lazy 2 du it lol
 
 ## Contributors
 
-I know nothing[![@Edsger-Wybe-Dijkstra](https://avatars1.githubusercontent.com/u/40728083?s=60&v=4)](https://github.com/Edsger-Wybe-Dijkstra)@Edsger-Wybe-Dijkstra
+IOI AKer[![@Edsger-Wybe-Dijkstra](https://avatars1.githubusercontent.com/u/40728083?s=60&v=4)](https://github.com/Edsger-Wybe-Dijkstra)@Edsger-Wybe-Dijkstra
 
 Bald man [![@ethan-enhe](https://avatars0.githubusercontent.com/u/32587510?s=60&v=4)](https://github.com/ethan-enhe)@ethan-enhe
 
