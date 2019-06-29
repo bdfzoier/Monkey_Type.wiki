@@ -31,6 +31,6 @@ Im just 2 lazy 2 du it lol
 
 IOI AKer[![@Edsger-Wybe-Dijkstra](https://avatars1.githubusercontent.com/u/40728083?s=60&v=4)](https://github.com/Edsger-Wybe-Dijkstra)@Edsger-Wybe-Dijkstra
 
-Bald man [![@ethan-enhe](https://avatars0.githubusercontent.com/u/32587510?s=60&v=4)](https://github.com/ethan-enhe)@ethan-enhe
+Bald Man LOLOLOLOLOLOL [![@ethan-enhe](https://avatars0.githubusercontent.com/u/32587510?s=60&v=4)](https://github.com/ethan-enhe)@ethan-enhe
 
-Cute [![@FilaretKun](https://avatars3.githubusercontent.com/u/43267021?s=60&v=4)](https://github.com/FilaretKun)@FilaretKun
+DumbAss [![@FilaretKun](https://avatars3.githubusercontent.com/u/43267021?s=60&v=4)](https://github.com/FilaretKun)@FilaretKun
